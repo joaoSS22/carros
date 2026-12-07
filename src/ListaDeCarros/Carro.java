@@ -5,7 +5,7 @@ public class Carro {
     public String nome;
     public String cor;
 
-    public void carro(String nome , String cor , double valor) {
+    public Carro(String nome , String cor , double valor) {
         this.nome = nome;
         this.valor = valor;
         this.cor = cor;

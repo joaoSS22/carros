@@ -7,25 +7,26 @@ public class Main {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+
         int NumeroCarros;
         do {
             System.out.println("Por favor digite o numero maximo de carros da sua lista. Max:50");
             NumeroCarros = scanner.nextInt();
             scanner.nextLine();
-        }while (NumeroCarros > 50);
+        }while (NumeroCarros > 50 || NumeroCarros < 1);
 
          Carro[] carros = new Carro[NumeroCarros];
 
 
     for (int i = 0; i < carros.length; i++){
         System.out.println("Por favor digite o nome de seu " + (i + 1)+ " carro");
-        Carro carro = new Carro();
-        carro.nome = scanner.nextLine();
+
+        String nome = scanner.nextLine();
         System.out.println("Por favor digite a cor de seu " + (i + 1) + " carro");
-        carro.cor = scanner.nextLine();
+        String cor = scanner.nextLine();
         System.out.println("Por favor digite o valor de seu " + (i + 1) + " carro");
-        carro.valor = scanner.nextDouble();
-        carros[i] = carro;
+        double valor = scanner.nextDouble();
+        carros[i] = new Carro(nome , cor , valor);
 
 
         scanner.nextLine();
